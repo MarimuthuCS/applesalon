@@ -52,9 +52,8 @@ export default function Login() {
   return (
     <div className="login">
       <div className="login-art">
-        <Link to="/" className="brand light">
-          <span className="shop-badge md">{store.salon.name.slice(0, 1)}</span>
-          <b>{store.salon.name}</b>
+        <Link to="/" className="login-logo">
+          <img src={`${import.meta.env.BASE_URL}apple-logo.svg`} alt={store.salon.name} />
         </Link>
         <div className="login-pitch">
           <h2>{t('Every chair. Every branch.')} <em>{t('One app.')}</em></h2>
@@ -72,12 +71,8 @@ export default function Login() {
           <LangSwitch />
         </div>
 
-        <div className="who-hd">
-          <span className="shop-badge">{store.salon.name.slice(0, 1)}</span>
-          <div>
-            <b>{store.salon.name}</b>
-            <span className="muted small">{store.salon.tagline}</span>
-          </div>
+        <div className="who-logo">
+          <img src={`${import.meta.env.BASE_URL}apple-logo-ink.svg`} alt={store.salon.name} />
         </div>
         <h1>{t('Sign in')}</h1>
 

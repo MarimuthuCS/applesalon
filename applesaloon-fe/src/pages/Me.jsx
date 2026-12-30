@@ -29,7 +29,7 @@ export default function Me() {
   return (
     <div className="cust-app">
       <header className="cust-top">
-        <span className="shop-badge sm">{store.salon.name.slice(0, 1)}</span>
+        <span className="shop-badge sm"><img src={`${import.meta.env.BASE_URL}apple-mark.svg`} alt="" /></span>
         <b className="grow">{store.salon.name}</b>
         <LangSwitch />
       </header>

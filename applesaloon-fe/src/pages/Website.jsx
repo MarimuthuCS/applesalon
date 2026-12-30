@@ -93,7 +93,7 @@ export default function Website() {
       <header className={'w-nav' + (solid || menu ? ' solid' : '')}>
         <div className="w-wrap w-nav-in">
           <Link to="/" className="w-logo">
-            <img src={import.meta.env.BASE_URL + 'icon.svg'} alt="" width="26" height="26" />
+            <img src={import.meta.env.BASE_URL + 'salon-icon.svg'} alt="" width="26" height="26" />
             <b>Salon Manager</b>
           </Link>
           <nav className={'w-links' + (menu ? ' open' : '')} onClick={() => setMenu(false)}>

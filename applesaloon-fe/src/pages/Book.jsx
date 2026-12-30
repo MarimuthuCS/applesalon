@@ -221,7 +221,7 @@ function BkHeader() {
   return (
     <header className="bk-hd">
       <div className="bk-hd-in">
-        <span className="shop-badge">{salon.name.slice(0, 1)}</span>
+        <span className="shop-badge"><img src={`${import.meta.env.BASE_URL}apple-mark.svg`} alt="" /></span>
         <div className="grow">
           <b>{salon.name}</b>
           <span>{sub}</span>

@@ -68,7 +68,7 @@ function Shell() {
     <div className="shell">
       <aside className="side">
         <div className="brand">
-          <Link to="/app" className="shop-badge md">{store.salon.name.slice(0, 1)}</Link>
+          <Link to="/app" className="shop-badge md"><img src={`${import.meta.env.BASE_URL}apple-mark.svg`} alt="" /></Link>
           <span className="brand-txt">
             <b>{store.salon.name}</b>
             <BranchBtn cls="" />
@@ -101,7 +101,7 @@ function Shell() {
 
       <header className="topbar">
         <div className="brand sm">
-          <Link to="/app" className="shop-badge md">{store.salon.name.slice(0, 1)}</Link>
+          <Link to="/app" className="shop-badge md"><img src={`${import.meta.env.BASE_URL}apple-mark.svg`} alt="" /></Link>
           <span className="brand-txt">
             <b>{store.salon.name}</b>
             <BranchBtn cls="" />

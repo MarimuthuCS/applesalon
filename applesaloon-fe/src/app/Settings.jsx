@@ -65,7 +65,7 @@ export default function Settings() {
       </header>
 
       <button className="card shop-card" onClick={() => setOpen('details')}>
-        <span className="shop-badge lg">{s.name.slice(0, 1)}</span>
+        <span className="shop-badge lg"><img src={`${import.meta.env.BASE_URL}apple-mark.svg`} alt="" /></span>
         <span className="grow">
           <b>{s.name}</b>
           <span className="muted">{s.tagline || s.area}</span>
