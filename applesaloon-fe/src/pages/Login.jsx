@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import Credit from '../Credit.jsx'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import Icon from '../Icon'
 import { useAuth } from '../auth'
@@ -125,6 +126,7 @@ export default function Login() {
         {mode === 'customer' && otpFor && (
           <PinPad key={otpFor} check={custCheck} label={t('Enter the OTP sent to {p}', { p: otpFor })} demo={t('Demo OTP') + ': ' + DEMO_OTP} />
         )}
+        <Credit />
       </div>
     </div>
   )
