@@ -4,6 +4,8 @@ The Salon Manager demo set up for Apple Mens Saloon (A/C men's saloon). It is av
 
 **Live demo:** https://marimuthucs.github.io/applesalon/
 
+**Android app (APK):** https://marimuthucs.github.io/applesalon/apple-saloon.apk
+
 ## Demo sign-in
 
 On the sign-in page, tap a name, or type the PIN.
