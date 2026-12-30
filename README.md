@@ -2,7 +2,7 @@
 
 The Salon Manager demo set up for Apple Mens Saloon (A/C men's saloon). It is available in English and Tamil.
 
-**Live demo:** https://marimuthucs.github.io/applesaloon/
+**Live demo:** https://marimuthucs.github.io/applesalon/
 
 ## Demo sign-in
 

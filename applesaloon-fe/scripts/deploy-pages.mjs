@@ -1,6 +1,6 @@
 /*
- * Publishes the app to GitHub Pages: https://marimuthucs.github.io/applesaloon/
- * Builds with the /applesaloon/ base, adds 404.html (so /applesaloon/login etc. open directly)
+ * Publishes the app to GitHub Pages: https://marimuthucs.github.io/applesalon/
+ * Builds with the /applesalon/ base, adds 404.html (so /applesalon/login etc. open directly)
  * and pushes dist/ to the gh-pages branch of this repo's origin.
  *
  *   npm run deploy
@@ -13,7 +13,7 @@ const root = join(import.meta.dirname, '..')
 const dist = join(root, 'dist')
 const run = (cmd, cwd = root, env = {}) => execSync(cmd, { cwd, stdio: 'inherit', env: { ...process.env, ...env } })
 
-run('npx vite build', root, { BASE: '/applesaloon/' })
+run('npx vite build', root, { BASE: '/applesalon/' })
 copyFileSync(join(dist, 'index.html'), join(dist, '404.html'))
 writeFileSync(join(dist, '.nojekyll'), '')
 
@@ -25,4 +25,4 @@ run('git init -q -b gh-pages', dist)
 run('git add -A', dist)
 run(`git -c user.name="${name}" -c user.email="${email}" commit -q -m "Deploy ${new Date().toISOString()}"`, dist)
 run(`git push -f ${remote} gh-pages`, dist)
-console.log('\nPublished. It is live at https://marimuthucs.github.io/applesaloon/ in a minute or two.')
+console.log('\nPublished. It is live at https://marimuthucs.github.io/applesalon/ in a minute or two.')

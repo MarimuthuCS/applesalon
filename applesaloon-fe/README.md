@@ -26,4 +26,4 @@ Demo sign-in: tap a name on the sign-in page, or type the PIN. Owner `1234`, cou
   WhatsApp Business API on a backend (planned for the Pro plan).
 - The login check runs in the browser; a real version needs a server.
 - `npm run check:ta` lists UI text that has no Tamil yet.
-- `npm run deploy` publishes to GitHub Pages under `/applesaloon/` (needs a git remote).
+- `npm run deploy` publishes to GitHub Pages under `/applesalon/` (needs a git remote).
